@@ -30,6 +30,12 @@ The project is intended for cybersecurity awareness and educational purposes.
 | Pandas | Data handling |
 | OpenPyXL | Excel file support |
 
+**##Project Interface**
+<img width="1785" height="852" alt="image" src="https://github.com/user-attachments/assets/69bb80b3-748f-480f-b971-9b6ad0fd0cfc" />
+<img width="1562" height="842" alt="image" src="https://github.com/user-attachments/assets/a3421a64-82a8-43ab-983c-22d274077b16" />
+<img width="1821" height="595" alt="image" src="https://github.com/user-attachments/assets/96f32e90-64e8-4e41-a1b7-2d4a1497dafd" />
+
+
 ## Project Structure
 
 ```text
